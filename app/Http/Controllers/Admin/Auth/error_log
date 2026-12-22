@@ -1,0 +1,20 @@
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/ForgotPasswordController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/ForgotPasswordController.php on line 9
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/LoginController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/LoginController.php on line 10
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/RegisterController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/RegisterController.php on line 11
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/ResetPasswordController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/ResetPasswordController.php on line 11
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/VerificationController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Auth/VerificationController.php on line 8

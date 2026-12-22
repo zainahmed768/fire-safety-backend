@@ -1,0 +1,32 @@
+[25-Apr-2024 17:08:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[22-Aug-2026 09:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[13-Sep-2026 19:49:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7
+[21-Sep-2026 06:32:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Kernel.php on line 7

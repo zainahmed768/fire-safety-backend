@@ -1,0 +1,32 @@
+[25-Apr-2024 17:08:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 8
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9
+[22-Aug-2026 09:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9
+[05-Sep-2026 20:55:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9
+[13-Sep-2026 19:49:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9
+[21-Sep-2026 06:32:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Exceptions/Handler.php on line 9

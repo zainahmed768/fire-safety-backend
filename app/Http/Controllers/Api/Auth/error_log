@@ -1,0 +1,12 @@
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Auth/AuthController.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Auth/AuthController.php on line 23
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Auth/ForgetPasswordController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Auth/ForgetPasswordController.php on line 13
+[21-Sep-2026 06:37:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Auth/PassportAuthController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Auth/PassportAuthController.php on line 16

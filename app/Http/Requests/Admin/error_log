@@ -1,0 +1,320 @@
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php on line 6
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php on line 6
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php on line 7
+[13-Sep-2026 19:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php on line 7
+[13-Sep-2026 19:51:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php on line 7
+[13-Sep-2026 19:51:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php on line 7
+[13-Sep-2026 19:51:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php on line 6
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php on line 6
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php on line 7
+[13-Sep-2026 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php on line 6
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php on line 6
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php on line 7
+[21-Sep-2026 06:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreAdministartorRequest.php on line 7
+[21-Sep-2026 06:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreChapterRequest.php on line 7
+[21-Sep-2026 06:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreFaqRequest.php on line 7
+[21-Sep-2026 06:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreCourseRequest.php on line 6
+[21-Sep-2026 06:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreBlogRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StorePageRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreMediaFileRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreQuizRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/StoreTestimonialRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAboutUsRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateAdministartorRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateBlogRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateChapterRequest.php on line 7
+[21-Sep-2026 06:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateCourseRequest.php on line 6
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateFaqRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateMediaFileRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdatePageRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateQuizRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateSiteSettingRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Admin/UpdateTestimonialRequest.php on line 7

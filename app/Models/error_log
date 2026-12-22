@@ -1,0 +1,1232 @@
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[22-Aug-2026 09:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[05-Sep-2026 20:55:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[05-Sep-2026 20:55:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[13-Sep-2026 19:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[13-Sep-2026 19:49:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/AboutUs.php on line 8
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Admin.php on line 10
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Bid.php on line 8
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Booking.php on line 8
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatus.php on line 8
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/BidStatusProperty.php on line 8
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Blog.php on line 8
+[21-Sep-2026 06:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Certificate.php on line 9
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chapter.php on line 8
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Chat.php on line 8
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ChatMessage.php on line 8
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/ContactUs.php on line 8
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Course.php on line 10
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/CourseResult.php on line 10
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Faq.php on line 8
+[21-Sep-2026 06:32:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Log.php on line 8
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/MediaFile.php on line 7
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/NewsLetter.php on line 8
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Notification.php on line 8
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Option.php on line 9
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Order.php on line 9
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/OrderDetail.php on line 9
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Page.php on line 7
+[21-Sep-2026 06:32:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Payment.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PromoCode.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyAmenities.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyFeature.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyListing.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertySafety.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyTag.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyType.php on line 8
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/PropertyView.php on line 8
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Question.php on line 10
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/QuizResult.php on line 9
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Quize.php on line 10
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Review.php on line 8
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/SiteSetting.php on line 7
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Testimonial.php on line 8
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UnavailableDate.php on line 8
+[21-Sep-2026 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/User.php on line 16
+[21-Sep-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserChapter.php on line 9
+[21-Sep-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserCourse.php on line 8
+[21-Sep-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/UserPreference.php on line 8
+[21-Sep-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Models/Wishlist.php on line 9

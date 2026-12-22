@@ -1,0 +1,8 @@
+[21-Sep-2026 06:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Traveller/BidsController.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Traveller/BidsController.php on line 21
+[21-Sep-2026 06:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Traveller/BookingsController.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Traveller/BookingsController.php on line 25

@@ -1,0 +1,304 @@
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php on line 10
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php on line 12
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php on line 11
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php on line 17
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php on line 9
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php on line 10
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php on line 14
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php on line 10
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php on line 11
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php on line 8
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php on line 10
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php on line 8
+[13-Sep-2026 19:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php on line 13
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php on line 9
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php on line 13
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php on line 12
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php on line 8
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php on line 11
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php on line 9
+[13-Sep-2026 19:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php on line 10
+[13-Sep-2026 19:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php on line 12
+[13-Sep-2026 19:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php on line 11
+[13-Sep-2026 19:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php on line 17
+[13-Sep-2026 19:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php on line 9
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php on line 10
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php on line 14
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php on line 10
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php on line 11
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php on line 8
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php on line 8
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php on line 13
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php on line 10
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php on line 9
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php on line 13
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php on line 12
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php on line 8
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php on line 11
+[13-Sep-2026 19:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php on line 9
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php on line 10
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php on line 12
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php on line 11
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php on line 17
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php on line 10
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php on line 9
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php on line 14
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php on line 10
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php on line 11
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php on line 8
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php on line 10
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php on line 8
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php on line 13
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php on line 9
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php on line 13
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php on line 12
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php on line 8
+[21-Sep-2026 06:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php on line 11
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php on line 9
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AboutUsController.php on line 10
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/AdministratorsController.php on line 12
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ContactUsController.php on line 9
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/BlogController.php on line 11
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/ChaptersController.php on line 17
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/Controller.php on line 10
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/CourseController.php on line 14
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/DashboardController.php on line 10
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/FaqController.php on line 11
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/IndexController.php on line 8
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/MediaFilesController.php on line 10
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/NewsLettersController.php on line 8
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PagesController.php on line 13
+[21-Sep-2026 06:34:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/PromoCodeController.php on line 9
+[21-Sep-2026 06:34:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuestionsController.php on line 13
+[21-Sep-2026 06:34:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/QuizController.php on line 12
+[21-Sep-2026 06:34:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/SiteSettingsController.php on line 8
+[21-Sep-2026 06:34:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/TestimonialController.php on line 11
+[21-Sep-2026 06:34:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Admin\Controller" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Admin/UserController.php on line 9

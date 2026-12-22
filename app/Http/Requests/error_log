@@ -1,0 +1,196 @@
+[22-Aug-2026 09:38:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[22-Aug-2026 09:38:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[22-Aug-2026 09:38:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[22-Aug-2026 09:38:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[22-Aug-2026 09:38:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[22-Aug-2026 09:38:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[22-Aug-2026 09:38:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[22-Aug-2026 09:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9
+[05-Sep-2026 20:55:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[05-Sep-2026 20:55:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[05-Sep-2026 20:55:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[05-Sep-2026 20:55:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[05-Sep-2026 20:55:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[05-Sep-2026 20:55:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[05-Sep-2026 20:55:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9
+[13-Sep-2026 19:49:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[13-Sep-2026 19:49:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[13-Sep-2026 19:49:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[13-Sep-2026 19:49:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[13-Sep-2026 19:49:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[13-Sep-2026 19:49:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[13-Sep-2026 19:49:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9
+[13-Sep-2026 19:49:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[13-Sep-2026 19:49:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[13-Sep-2026 19:49:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[13-Sep-2026 19:49:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[13-Sep-2026 19:49:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[13-Sep-2026 19:49:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[13-Sep-2026 19:49:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[21-Sep-2026 06:32:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9
+[21-Sep-2026 06:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBidRequest.php on line 9
+[21-Sep-2026 06:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StorePropertyRequest.php on line 9
+[21-Sep-2026 06:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/DeleteFileRequest.php on line 9
+[21-Sep-2026 06:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/StoreBookingRequest.php on line 9
+[21-Sep-2026 06:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdateBidStatusRequest.php on line 9
+[21-Sep-2026 06:32:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyDateRequest.php on line 9
+[21-Sep-2026 06:32:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/UpdatePropertyRequest.php on line 9

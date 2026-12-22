@@ -1,0 +1,140 @@
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9
+[22-Aug-2026 09:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[22-Aug-2026 09:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[22-Aug-2026 09:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[22-Aug-2026 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9
+[13-Sep-2026 19:49:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[13-Sep-2026 19:49:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[21-Sep-2026 06:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9
+[21-Sep-2026 06:32:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/AccountActivation.php on line 10
+[21-Sep-2026 06:32:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/PasswordResetEmail.php on line 10
+[21-Sep-2026 06:32:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/OtpEmail.php on line 9
+[21-Sep-2026 06:32:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentAssignedMail.php on line 9
+[21-Sep-2026 06:32:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Mail/StudentSignupMail.php on line 9

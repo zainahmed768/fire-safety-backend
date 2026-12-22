@@ -1,0 +1,56 @@
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10
+[22-Aug-2026 09:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10
+[22-Aug-2026 09:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10
+[05-Sep-2026 20:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[13-Sep-2026 19:49:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10
+[13-Sep-2026 19:49:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10
+[13-Sep-2026 19:49:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[21-Sep-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/UserResetPasswordNotification.php on line 16
+[21-Sep-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Notifications/AdminResetPasswordNotification.php on line 10

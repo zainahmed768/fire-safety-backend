@@ -1,0 +1,80 @@
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php on line 9
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php on line 7
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php on line 7
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php on line 9
+[13-Sep-2026 19:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php on line 9
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php on line 7
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php on line 9
+[13-Sep-2026 19:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php on line 7
+[21-Sep-2026 06:33:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php on line 9
+[21-Sep-2026 06:33:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php on line 7
+[21-Sep-2026 06:33:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php on line 9
+[21-Sep-2026 06:33:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/LoginUserRequest.php on line 9
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/OrderRequest.php on line 7
+[21-Sep-2026 06:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/PromoCodeRequest.php on line 7
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/RegisterUserRequest.php on line 9
+[21-Sep-2026 06:34:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Requests/Api/StoreStudentRequest.php on line 7

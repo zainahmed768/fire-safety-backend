@@ -1,0 +1,12 @@
+[21-Sep-2026 06:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Property/BookingsController.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Property/BookingsController.php on line 22
+[21-Sep-2026 06:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Property/BidsController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Property/BidsController.php on line 20
+[21-Sep-2026 06:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Property/ListingController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Property/ListingController.php on line 14

@@ -1,0 +1,4 @@
+[21-Sep-2026 06:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Api\BaseController" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Chat/ChatController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/app/Http/Controllers/Api/Chat/ChatController.php on line 15

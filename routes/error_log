@@ -1,0 +1,192 @@
+[25-Apr-2024 17:07:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/admin.php on line 16
+[25-Apr-2024 17:07:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/api.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/api.php on line 17
+[25-Apr-2024 17:07:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/channels.php on line 16
+[25-Apr-2024 17:07:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/console.php on line 17
+[25-Apr-2024 17:07:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/front.php on line 16
+[25-Apr-2024 17:07:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/routes/web.php on line 16
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[22-Aug-2026 09:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[22-Aug-2026 09:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16
+[05-Sep-2026 20:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[05-Sep-2026 20:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[05-Sep-2026 20:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[05-Sep-2026 20:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[05-Sep-2026 20:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[05-Sep-2026 20:55:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[13-Sep-2026 19:49:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[13-Sep-2026 19:49:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[13-Sep-2026 19:49:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[13-Sep-2026 19:49:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16
+[21-Sep-2026 06:31:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[21-Sep-2026 06:31:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[21-Sep-2026 06:31:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[21-Sep-2026 06:31:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[21-Sep-2026 06:31:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[21-Sep-2026 06:31:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/admin.php on line 17
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/api.php on line 23
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/console.php on line 17
+[21-Sep-2026 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/channels.php on line 16
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/front.php on line 16
+[21-Sep-2026 06:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/routes/web.php on line 16

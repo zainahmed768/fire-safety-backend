@@ -1,0 +1,32 @@
+[25-Apr-2024 17:07:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/bidnight-backend.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[22-Aug-2026 09:38:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[22-Aug-2026 09:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[05-Sep-2026 20:54:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[13-Sep-2026 19:49:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[13-Sep-2026 19:49:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[21-Sep-2026 06:31:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14
+[21-Sep-2026 06:31:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/bootstrap/app.php on line 14

@@ -1,0 +1,112 @@
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[22-Aug-2026 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
+[22-Aug-2026 09:38:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[22-Aug-2026 09:38:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[22-Aug-2026 09:38:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
+[22-Aug-2026 09:38:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[05-Sep-2026 20:55:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[05-Sep-2026 20:55:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[05-Sep-2026 20:55:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[05-Sep-2026 20:55:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
+[13-Sep-2026 19:49:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[13-Sep-2026 19:49:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[13-Sep-2026 19:49:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[13-Sep-2026 19:49:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
+[13-Sep-2026 19:49:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[13-Sep-2026 19:49:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[13-Sep-2026 19:49:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[13-Sep-2026 19:49:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
+[21-Sep-2026 06:31:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[21-Sep-2026 06:31:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[21-Sep-2026 06:31:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[21-Sep-2026 06:31:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
+[21-Sep-2026 06:32:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/AdminsTableSeeder.php on line 7
+[21-Sep-2026 06:32:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/DatabaseSeeder.php on line 8
+[21-Sep-2026 06:32:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/SiteSettingsTableSeeder.php on line 7
+[21-Sep-2026 06:32:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/developerourbase/public_html/safety-build-updated.developer-ourbase-camp.com/database/seeders/UserTableSeeder.php on line 8
